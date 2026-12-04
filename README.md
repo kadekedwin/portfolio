@@ -17,11 +17,16 @@ npm run dev
 
 ## Deployment
 
-Pushing to `main` runs `.github/workflows/ci-cd-prod.yml`: lint and build, publish the image to GHCR, then deploy over SSH with docker compose. The image is nginx serving the static build on port 3000.
+The site is hosted on Cloudflare Workers as static assets (`wrangler.jsonc`, no Worker script). Cloudflare Workers Builds is connected to this repo and deploys every push to `main`:
+
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+
+GitHub Actions (`.github/workflows/ci.yml`) only lints and builds. To deploy by hand:
 
 ```bash
-docker build -t portfolio:latest .
-docker compose --env-file .env.docker up -d
+npx wrangler login
+npm run deploy
 ```
 
-The previous Next.js version is kept at tag `v1-nextjs`.
+The previous Next.js site is kept in the `archive/v1-nextjs` branch and the `v1-nextjs` tag.
