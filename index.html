@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Edwin</title>
+    <meta name="description" content="Edwin, full stack developer from Bali building mobile apps." />
+    <meta property="og:title" content="Edwin" />
+    <meta property="og:description" content="Full stack developer from Bali building mobile apps." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/avatar.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  </head>
+  <body>
+    <div class="field" aria-hidden="true"><canvas id="field"></canvas></div>
+
+    <div class="wrap">
+      <header class="top">
+        <span class="prompt"><b>edwin</b>@dev:~$<span class="caret"></span></span>
+        <nav aria-label="Sections">
+          <a href="#whoami">whoami</a>
+          <a href="#projects">projects</a>
+          <a href="#experience">experience</a>
+          <a href="#contact">contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-label="Intro">
+          <div class="id">
+            <div class="avatar" role="img" aria-label="Edwin"></div>
+            <div>
+              <h1>Edwin</h1>
+              <p>Full Stack Developer</p>
+            </div>
+          </div>
+          <p class="lede"><span class="m">I’m a</span> full-stack developer <span class="m">from</span> Bali<span class="m">, building</span> mobile apps <span class="m">with AI as a partner to ship simple, fast products. Right now I work at</span> <a href="https://edwindeveloper.my.id" target="_blank" rel="noopener">edwindeveloper</a><span class="m">.</span></p>
+        </section>
+
+        <section id="whoami" aria-labelledby="h-who">
+          <h2 id="h-who"><b>~/</b>whoami</h2>
+          <div class="term">
+            <div class="term-bar"><span>edwin@dev: ~</span><span>zsh — 80×24</span></div>
+            <div class="term-body">
+              <p class="cmd"><b>$</b> fetch --me</p>
+              <div class="fetch">
+                <pre class="ascii" aria-hidden="true">         _.,,,,._
+           ,d$$$$$$$$SSIi:.
+        ,S$$$$$$$$$$$$SIIi:.
+       jI$$$$$$$$$$$$$$SISSi:.
+      ,S$$$$$$$$$$$$$$$$$$Ii:
+     jª?$$$$$$$$$$$$$$$$$$$Ii
+     :  ?$$$$$$$$$$$S7IISS$$I:
+    j_ /$$7`°4$$$$$7:iIS$$$$I'
+    ª?"?$$:    `$k :iIIS$$$7'
+     ¦  ?$L,  ,d$      $$$7'
+    ,d._J$$$$S$$$L,_•'$$
+    ?$$$$$$k:?$$ª°,  °'
+    \:`°ººº^`:jIS7
+    j$k,i;/_,oSSI'
+    ?SSS$$$$$?ª`
+     `ººº°"`</pre>
+                <div class="info">
+                  <div class="host">edwin@dev</div>
+                  <div class="rule">──────────────────────────────</div>
+                  <dl class="kv">
+                    <dt>role</dt><dd>Full Stack Developer</dd>
+                    <dt>work</dt><dd><a href="https://edwindeveloper.my.id" target="_blank" rel="noopener">edwindeveloper.my.id</a></dd>
+                    <dt>study</dt><dd>Universitas Pendidikan Ganesha</dd>
+                    <dt>stack</dt><dd>Kotlin, Kotlin Multiplatform, Android, iOS, Git</dd>
+                    <dt>tz</dt><dd>WITA, UTC+8</dd>
+                    <dt>local</dt><dd id="clock">--:--</dd>
+                  </dl>
+                  <div class="swatches" title="Kotlin, Kotlin Multiplatform, Android, iOS, Git">
+                    <i style="--c:#7F52FF"></i><i style="--c:#C711E1"></i><i style="--c:#3DDC84"></i><i style="--c:var(--fg)"></i><i style="--c:#F05032"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" aria-labelledby="h-proj">
+          <h2 id="h-proj"><b>~/</b>projects</h2>
+          <div class="empty">
+            <p class="cmd"><b>$</b> ls ~/projects</p>
+            <p>total 0</p>
+            <p class="soon">New projects are on the way.<span class="caret"></span></p>
+          </div>
+        </section>
+
+        <section id="github" aria-labelledby="h-gh">
+          <h2 id="h-gh"><b>~/</b>github</h2>
+          <div class="gh-head">
+            <p class="gh-total"><b id="gh-total">—</b> <span>contributions in the last year</span></p>
+            <a class="gh-link" href="https://github.com/kadekedwin" target="_blank" rel="noopener">github.com/kadekedwin ↗</a>
+          </div>
+          <div id="cal-scroll">
+            <div class="cal" id="cal" role="img" aria-label="GitHub contribution calendar">
+              <div class="months" id="months"></div>
+              <div class="days" id="days"></div>
+            </div>
+          </div>
+          <div class="gh-foot">
+            <span class="readout" id="readout">hover a day</span>
+            <span class="legend"><span>less</span><i style="background:var(--c0, color-mix(in srgb, var(--fg) 7%, transparent))"></i><i style="background:color-mix(in srgb, var(--accent) 32%, transparent)"></i><i style="background:color-mix(in srgb, var(--accent) 55%, transparent)"></i><i style="background:color-mix(in srgb, var(--accent) 78%, transparent)"></i><i style="background:var(--accent)"></i><span>more</span></span>
+          </div>
+        </section>
+
+        <section id="experience" aria-labelledby="h-exp">
+          <h2 id="h-exp"><b>~/</b>experience</h2>
+          <ul class="rows">
+            <li class="row">
+              <span class="when">2026 — now</span>
+              <div class="what"><b>Full Stack Developer</b> <span class="at">at</span> <a href="https://edwindeveloper.my.id" target="_blank" rel="noopener">edwindeveloper ↗</a></div>
+            </li>
+            <li class="row">
+              <span class="when">2023 — 2026</span>
+              <div class="what"><b>Full Stack Developer</b> <span class="at">at</span> Blisdev Zero Bit
+                <p>Building scalable web and mobile applications using modern tech stacks.</p>
+              </div>
+            </li>
+            <li class="row">
+              <span class="when">2024</span>
+              <div class="what"><b>Student</b> <span class="at">at</span> Undiksha
+                <p>Universitas Pendidikan Ganesha, Bali</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="h-about">
+          <h2 id="h-about"><b>~/</b>about</h2>
+          <div class="about">
+            <p>My code is clean, but my designs are messy in all the right ways. I make interfaces that get attention without shouting.</p>
+            <p>I like working at the edge of what’s possible. I keep trying new frameworks and tools and treat every project as a playground. If there’s a better, faster or cooler way to build it, I’m learning it.</p>
+          </div>
+        </section>
+
+        <section id="contact" aria-labelledby="h-contact">
+          <h2 id="h-contact"><b>~/</b>contact</h2>
+          <div class="mail">
+            <span class="sig">$ mail</span>
+            <span id="email">kadekedwin12@gmail.com</span>
+            <button id="copy" type="button" class="copy" aria-live="polite">copy</button>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/kadekedwin" target="_blank" rel="noopener">github ↗</a>
+            <a href="https://x.com/kadekedwin" target="_blank" rel="noopener">x ↗</a>
+            <a href="https://www.linkedin.com/in/kadekedwin/" target="_blank" rel="noopener">linkedin ↗</a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>© 2026 Edwin</span>
+        <span>made in Bali</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
