@@ -126,6 +126,8 @@ function renderContributions() {
     const months = $("months");
     const readout = $("readout");
     const totalText = total.toLocaleString("en-US");
+    const idleText = window.matchMedia("(hover: none)").matches ? "tap a day" : "hover a day";
+    readout.textContent = idleText;
 
     $("gh-total").textContent = totalText;
     cal.setAttribute(
@@ -167,7 +169,7 @@ function renderContributions() {
         const n = counts[+i];
         readout.innerHTML = `<b>${n === 0 ? "No" : n}</b> contribution${n === 1 ? "" : "s"} on ${dayFmt.format(t0 + +i * DAY)}`;
     });
-    days.addEventListener("pointerleave", () => (readout.textContent = "hover a day"));
+    days.addEventListener("pointerleave", () => (readout.textContent = idleText));
 }
 
 /* Copy email */

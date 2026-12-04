@@ -19,6 +19,7 @@ body { margin: 0; }
 img { max-width: 100%; }
 [hidden] { display: none !important; }
 
+html { overflow-x: clip; }
 body {
   background: var(--bg);
   color: var(--fg);
@@ -62,6 +63,15 @@ a { color: inherit; text-decoration: none; }
 
 main { display: grid; gap: 64px; padding-block: 72px 40px; }
 
+/* Phones: nav gets its own row under the prompt, tighter vertical rhythm */
+@media (max-width: 560px) {
+  .top { flex-wrap: wrap; row-gap: 6px; padding-block: 16px 8px; }
+  .top nav { flex: 1 0 100%; justify-content: space-between; margin-inline: -9px; }
+  .top nav a { padding: 8px 9px; }
+  main { gap: 52px; padding-block: 44px 32px; }
+  section { gap: 14px; }
+}
+
 /* Hero */
 .hero { display: grid; gap: 22px; }
 .id { display: flex; align-items: center; gap: 12px; }
@@ -103,7 +113,8 @@ dl { margin: 0; display: grid; gap: 1px; }
 .swatches { display: flex; gap: 0; margin-top: 10px; }
 .swatches i { width: 22px; height: 12px; background: var(--c); }
 @media (max-width: 560px) {
-  .fetch { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .fetch { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .ascii { justify-self: center; }
   .term-body { padding: 16px 14px; }
 }
 
