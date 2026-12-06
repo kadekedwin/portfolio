@@ -154,7 +154,7 @@ function renderContributions() {
             const d = new Date(t0 + (w * 7 + k) * DAY);
             if (d.getUTCDate() === 1) label = d;
         }
-        if (label && w - lastLabel >= 3 && w <= weeks - 2) {
+        if (label && w - lastLabel >= 4 && w <= weeks - 2) {
             const span = document.createElement("span");
             span.textContent = monthFmt.format(label);
             span.style.gridColumn = `${w + 1} / span 3`;
